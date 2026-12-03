@@ -79,14 +79,14 @@ export default function AboutPage() {
             <AccordionItem value="item-2">
               <AccordionTrigger className="text-base md:text-lg">How do I transfer or sell a ticket to someone?</AccordionTrigger>
               <AccordionContent className="text-base md:text-base font-thin">
-                You&#39;ll need to make arrangements with that person.  Records On The Wall is not responsble for any secondary market transactions.  If you&#39;re transferring a ticket, you can simply email us <a href="mailto:info@recsonthewall.com" className="text-orange-500 font-light" target="_blank" rel="noopener noreferrer">here</a>.
+                You&#39;ll need to make arrangements with that person.  Records On The Wall is not responsible for any secondary market transactions.  If you&#39;re transferring a ticket, you can simply email us <a href="mailto:info@recsonthewall.com" className="text-orange-500 font-light" target="_blank" rel="noopener noreferrer">here</a>.
               </AccordionContent>
             </AccordionItem>
 
             <AccordionItem value="item-3">
               <AccordionTrigger className="text-base md:text-lg">Can I get a refund after I purchase?</AccordionTrigger>
               <AccordionContent className="text-base md:text-base font-thin">
-                No.  All sales are final.  In the situation where the event gets canceled for any reason, we will refund your ticket purchase or exchange it for a future event.  If you can&#39;t make it to the event, you can transfer your ticket to someone else.
+                No.  All sales are final.  In the situation where the event gets canceled for any reason, we will refund your ticket purchase (ticket price plus any applicable taxes) or exchange it for a future event.  If you can&#39;t make it to the event, you can transfer your ticket to someone else.  The ticket fee is non-refundable.
               </AccordionContent>
             </AccordionItem>
 
