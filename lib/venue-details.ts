@@ -32,10 +32,10 @@ export const venueMaps = [
     mapsUrl: "https://maps.app.goo.gl/ZxxtG3iLnmkhFKz57"
   },
   {
-    name: "Bar 404",
-    address: "404 North Broadway",
-    city: "Denver, CO",
-    mapsUrl: "https://maps.app.goo.gl/V47CNJBs3ney1syc7"
+    name: "Vision Studios",
+    address: "3875 Green Industrial Way",
+    city: "Atlanta, GA",
+    mapsUrl: "https://maps.app.goo.gl/ic9RP63cknsZCP8d7"
   },
   {
     name: "The Hunt House",

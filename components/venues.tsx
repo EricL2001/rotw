@@ -35,10 +35,10 @@ const partners = [
     url: "https://www.evergreenlivemusic.com",
   },
   {
-    name: "Bar 404",
-    city: "Denver, CO",
-    src: "/bar-404.jpg",
-    url: "https://www.bar404broadway.com",
+    name: "Vision Studios",
+    city: "Atlanta, GA",
+    src: "/vision-studios.jpg",
+    url: "https://www.visionstudiosatl.com",
   },
   {
     name: "Velvet Banjo",
