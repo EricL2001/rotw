@@ -91,20 +91,27 @@ export default function AboutPage() {
             </AccordionItem>
 
             <AccordionItem value="item-4">
+              <AccordionTrigger className="text-base md:text-lg">What items are prohibited at shows?</AccordionTrigger>
+              <AccordionContent className="text-base md:text-base font-thin">
+                No weapons including firearms, explosives, knives, and other weapons that might be considered dangerous or that could cause harm. Other prohibited items may include illegal substances, outside food and beverages, and professional recording equipment (unless approved by the venue and/or promoter).
+              </AccordionContent>
+            </AccordionItem>
+
+            <AccordionItem value="item-5">
               <AccordionTrigger className="text-base md:text-lg">Do you share my email with anyone?</AccordionTrigger>
               <AccordionContent className="text-base md:text-base font-thin">
                 Never. Your email stays with us and is only used for marketing purposes. We don&#39;t sell, rent, or share your information with third parties.  Stripe has their own privacy policy, which you can read <a href="https://stripe.com/privacy" className="text-orange-500 font-light" target="_blank" rel="noopener noreferrer">here</a>.
               </AccordionContent>
             </AccordionItem>
 
-            <AccordionItem value="item-5">
+            <AccordionItem value="item-6">
               <AccordionTrigger className="text-base md:text-lg">What are the ticket fees?</AccordionTrigger>
               <AccordionContent className="text-base md:text-base font-thin">
                 Any ticket of $10 or more is $3.50/ticket. For tickets under $10, the fee is $1.00/ticket.  We itemize all sales tax and fees before you get to checkout, so you know exactly what you&#39;re paying for.
               </AccordionContent>
             </AccordionItem>
 
-            <AccordionItem value="item-6">
+            <AccordionItem value="item-7">
               <AccordionTrigger className="text-base md:text-lg">I have some questions about my purchase. What should I do?</AccordionTrigger>
               <AccordionContent className="text-base md:text-base font-thin">
                 Send us a line. We&#39;re here to help you out anytime. You can email us <a href="mailto:info@recsonthewall.com" className="text-orange-500 font-light" target="_blank" rel="noopener noreferrer">here</a>.
