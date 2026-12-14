@@ -54,12 +54,12 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/" className="text-muted-foreground transition-colors hover:text-primary">
+                <Link href="/terms" className="text-muted-foreground transition-colors hover:text-primary">
                   Terms of Service
                 </Link>
               </li>
               <li>
-                <Link href="/" className="text-muted-foreground transition-colors hover:text-primary">
+                <Link href="/privacy" className="text-muted-foreground transition-colors hover:text-primary">
                   Privacy Policy
                 </Link>
               </li>
