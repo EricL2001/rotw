@@ -717,9 +717,7 @@ export default function TermsPage() {
                     className="max-w-[42rem] leading-relaxed text-muted-foreground
                                text-[18px] md:text-lg lg:text-2xl font-light"
                 >
-                    <span className="font-semibold">ARDEN ENTERPRISE LLC d/b/a Records On The Wall</span><br />
-                    Email: <Link href="mailto:info@recsonthewall.com" target="_blank" className="text-orange-500 font-light">info@recsonthewall.com</Link><br />
-                    Website: <Link href="https://www.recordsonthewall.co" target="_blank" className="text-orange-500 font-light" rel="noopener noreferrer">https://www.recsonthewall.co</Link>
+                    Email: <Link href="mailto:info@recsonthewall.com" target="_blank" className="text-orange-500 font-light">info@recsonthewall.com</Link>
                 </p>
             </div>
         </div>
