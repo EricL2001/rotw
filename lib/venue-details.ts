@@ -1,6 +1,6 @@
 // this list is used to provide venue name, address, city, State and map URL link on the shows/[slug]/page.tsx and passed to resend emails via the EmailTemplate component
 
-export const venueMaps = [
+export const venueDetails = [
   {
     name: "Heist Brewery - NoDa",
     address: "2909 N Davidson St STE 200",
@@ -53,5 +53,5 @@ export const venueMaps = [
 
 // helper function to find venue by name
 export const findVenueByName = (venueName: string) => {
-  return venueMaps.find((v) => v.name === venueName);
+  return venueDetails.find((v) => v.name === venueName);
 };
